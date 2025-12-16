@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Funngro Teenlancer - Earn your first income. Work with real companies, gain experience, and financial independence.">
+    <meta name="keywords" content="teenlancer, student jobs, internships, funngro, earn money, teen freelance">
+    <title>Funngro | Teenlancer - Earn Your First Income</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="https://kit.fontawesome.com/a076d05399.js" crossorigin="anonymous"></script>
+    <!-- Placeholder for icons -->
+    <style>
+        /* Component Specific Styles */
+        .hero {
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            padding-top: var(--nav-height);
+        }
+
+        .stat-number {
+            font-size: 3rem;
+            font-weight: 800;
+            color: var(--primary);
+            line-height: 1;
+        }
+
+        .category-icon {
+            font-size: 2.5rem;
+            margin-bottom: 20px;
+            color: var(--secondary);
+        }
+
+        .feature-list li {
+            margin-bottom: 12px;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            color: var(--text-muted);
+        }
+
+        .feature-list i {
+            color: var(--secondary);
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container nav-content">
+            <a href="index.html" class="logo">
+                Funngro<span>.</span>
+            </a>
+            <div class="menu-toggle" onclick="toggleMenu()">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+            <div class="nav-links" id="navLinks">
+                <a href="index.html" class="nav-link active">Teen</a>
+                <a href="company.html" class="nav-link">Company</a>
+                <a href="#" class="nav-link">Shelancer</a>
+                <a href="#" class="btn btn-primary">Download App</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="section-bg"></div>
+        <div class="container grid-2">
+            <div data-aos="fade-right">
+                <div class="badge"
+                    style="background: rgba(16, 185, 129, 0.1); color: var(--secondary); display: inline-block; padding: 6px 16px; border-radius: 20px; font-size: 0.9rem; margin-bottom: 20px; border: 1px solid rgba(16, 185, 129, 0.2);">
+                    🚀 Smart income for smart generation
+                </div>
+                <h1>Start Your Career as a <span class="text-gradient">Teenlancer</span></h1>
+                <p>Work with real companies, complete real projects, and earn real money. Gain experience certificates
+                    and build your portfolio before you even graduate.</p>
+                <div style="display: flex; gap: 15px;">
+                    <a href="#" class="btn btn-primary">Start Earning</a>
+                    <a href="#" class="btn btn-outline">Watch Video</a>
+                </div>
+            </div>
+            <div class="hero-image" data-aos="fade-left">
+                <!-- Abstract UI Representation using CSS/SVG placeholder -->
+                <div style="position: relative;">
+                    <div class="card animate-float"
+                        style="padding: 20px; background: rgba(20, 30, 45, 0.9); backdrop-filter: blur(20px); border: 1px solid rgba(255,255,255,0.1); border-radius: 24px;">
+                        <div style="display: flex; align-items: center; gap: 15px; margin-bottom: 20px;">
+                            <div
+                                style="width: 50px; height: 50px; background: var(--gradient-main); border-radius: 50%;">
+                            </div>
+                            <div>
+                                <h4 style="margin-bottom: 4px;">Web Design Project</h4>
+                                <small style="color: var(--secondary);">₹ 5,000 / project</small>
+                            </div>
+                        </div>
+                        <div
+                            style="height: 8px; background: rgba(255,255,255,0.1); border-radius: 4px; margin-bottom: 10px; width: 100%;">
+                        </div>
+                        <div style="height: 8px; background: rgba(255,255,255,0.1); border-radius: 4px; width: 70%;">
+                        </div>
+                    </div>
+
+                    <div class="card animate-float"
+                        style="position: absolute; bottom: -40px; right: -20px; width: 200px; padding: 15px; animation-delay: 1s;">
+                        <div style="display: flex; justify-content: space-between; align-items: center;">
+                            <span>Balance</span>
+                            <span style="color: var(--secondary);">+12%</span>
+                        </div>
+                        <h3>₹ 12,450</h3>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Stats Section -->
+    <section>
+        <div class="container">
+            <div class="grid-4">
+                <div class="card" data-aos="fade-up" data-aos-delay="0">
+                    <div class="stat-number">4k+</div>
+                    <p style="margin: 0;">Companies</p>
+                </div>
+                <div class="card" data-aos="fade-up" data-aos-delay="100">
+                    <div class="stat-number">12</div>
+                    <p style="margin: 0;">Categories</p>
+                </div>
+                <div class="card" data-aos="fade-up" data-aos-delay="200">
+                    <div class="stat-number">5M+</div>
+                    <p style="margin: 0;">Teenlancers</p>
+                </div>
+                <div class="card" data-aos="fade-up" data-aos-delay="300">
+                    <div class="stat-number">1k+</div>
+                    <p style="margin: 0;">Live Projects</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Categories Section -->
+    <section>
+        <div class="container">
+            <div style="text-align: center; margin-bottom: 60px;">
+                <h2>Find Your <span class="text-gradient">Passion</span></h2>
+                <p style="max-width: 600px; margin: 0 auto;">Choose from a variety of categories to start your journey.
+                    Whether you are creative, analytical, or technical, we have something for you.</p>
+            </div>
+
+            <div class="grid-3">
+                <div class="card" data-aos="zoom-in">
+                    <div class="category-icon">📱</div>
+                    <h3>Social Media Marketing</h3>
+                    <p>Manage social media pages and create engaging content for brands.</p>
+                    <a href="#" style="color: var(--primary);">Learn more →</a>
+                </div>
+                <div class="card" data-aos="zoom-in" data-aos-delay="100">
+                    <div class="category-icon">💻</div>
+                    <h3>Website Design</h3>
+                    <p>Design beautiful, responsive websites for startups and companies.</p>
+                    <a href="#" style="color: var(--primary);">Learn more →</a>
+                </div>
+                <div class="card" data-aos="zoom-in" data-aos-delay="200">
+                    <div class="category-icon">🖊️</div>
+                    <h3>Content Writing</h3>
+                    <p>Write blogs, articles, and website content to drive engagement.</p>
+                    <a href="#" style="color: var(--primary);">Learn more →</a>
+                </div>
+                <div class="card" data-aos="zoom-in" data-aos-delay="300">
+                    <div class="category-icon">🎥</div>
+                    <h3>Video Creation</h3>
+                    <p>Edit videos and create reels for marketing campaigns.</p>
+                    <a href="#" style="color: var(--primary);">Learn more →</a>
+                </div>
+                <div class="card" data-aos="zoom-in" data-aos-delay="400">
+                    <div class="category-icon">🎨</div>
+                    <h3>Graphic Design</h3>
+                    <p>Create logos, brochures, and visual assets.</p>
+                    <a href="#" style="color: var(--primary);">Learn more →</a>
+                </div>
+                <div class="card" data-aos="zoom-in" data-aos-delay="500">
+                    <div class="category-icon">📊</div>
+                    <h3>Data Entry</h3>
+                    <p>Help companies organize their data efficiently.</p>
+                    <a href="#" style="color: var(--primary);">Learn more →</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Us Section -->
+    <section style="background: linear-gradient(180deg, var(--bg-dark) 0%, rgba(59, 130, 246, 0.05) 100%);">
+        <div class="container grid-2">
+            <div data-aos="fade-right">
+                <div
+                    style="position: relative; width: 100%; height: 400px; border-radius: 20px; overflow: hidden; background: #1a202c;">
+                    <!-- Placeholder for image -->
+                    <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80"
+                        alt="Teens working together"
+                        style="width: 100%; height: 100%; object-fit: cover; opacity: 0.8;">
+                </div>
+            </div>
+            <div data-aos="fade-left">
+                <h2>Why start <span class="text-gradient">Early?</span></h2>
+                <p>Warren Buffet, Bill Gates, Steve Jobs - they all started in their teens. Financial independence is
+                    just the beginning.</p>
+                <ul class="feature-list" style="list-style: none;">
+                    <li>
+                        <span style="color: var(--secondary); margin-right: 10px;">✓</span>
+                        <span>Financial Freedom & Independence</span>
+                    </li>
+                    <li>
+                        <span style="color: var(--secondary); margin-right: 10px;">✓</span>
+                        <span>Real World Experience</span>
+                    </li>
+                    <li>
+                        <span style="color: var(--secondary); margin-right: 10px;">✓</span>
+                        <span>Build Professional Network</span>
+                    </li>
+                    <li>
+                        <span style="color: var(--secondary); margin-right: 10px;">✓</span>
+                        <span>Discover Your True Passion</span>
+                    </li>
+                </ul>
+                <a href="#" class="btn btn-primary" style="margin-top: 20px;">Join Now</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="grid-4">
+                <div>
+                    <h3 class="logo" style="margin-bottom: 20px;">Funngro<span>.</span></h3>
+                    <p>Enabling the smart generation to earn, learn, and grow financially.</p>
+                </div>
+                <div>
+                    <h4>Company</h4>
+                    <ul style="list-style: none; margin-top: 15px;">
+                        <li style="margin-bottom: 10px;"><a href="#" class="text-muted">About Us</a></li>
+                        <li style="margin-bottom: 10px;"><a href="#" class="text-muted">Careers</a></li>
+                        <li style="margin-bottom: 10px;"><a href="#" class="text-muted">Blog</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4>Legal</h4>
+                    <ul style="list-style: none; margin-top: 15px;">
+                        <li style="margin-bottom: 10px;"><a href="#" class="text-muted">Privacy Policy</a></li>
+                        <li style="margin-bottom: 10px;"><a href="#" class="text-muted">Terms of Service</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4>Connect</h4>
+                    <div style="display: flex; gap: 15px; margin-top: 15px;">
+                        <a href="#" class="text-muted"><i class="fab fa-twitter"></i> Twitter</a>
+                        <a href="#" class="text-muted"><i class="fab fa-instagram"></i> Insta</a>
+                    </div>
+                </div>
+            </div>
+            <div
+                style="text-align: center; margin-top: 60px; padding-top: 20px; border-top: 1px solid rgba(255,255,255,0.05); color: var(--text-muted);">
+                &copy; 2024 Funngro. All rights reserved.
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        AOS.init({
+            duration: 800,
+            once: true,
+            offset: 100
+        });
+
+        function toggleMenu() {
+            const nav = document.getElementById('navLinks');
+            nav.classList.toggle('active');
+        }
+    </script>
+</body>
+
+</html>

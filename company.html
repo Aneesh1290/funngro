@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Hire smart teens for your company projects on Funngro. Social media, web design, content writing, and more. Cost-effective and efficient.">
+    <meta name="keywords"
+        content="hire teens, micro internships, student freelancers, cost effective hiring, gen z talent">
+    <title>Funngro for Companies | Hire Smart Talent</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <style>
+        .process-step {
+            position: relative;
+            padding-left: 50px;
+            margin-bottom: 40px;
+        }
+
+        .process-step::before {
+            content: '';
+            position: absolute;
+            left: 19px;
+            top: 0;
+            bottom: -40px;
+            width: 2px;
+            background: rgba(59, 130, 246, 0.2);
+        }
+
+        .process-step:last-child::before {
+            display: none;
+        }
+
+        .step-number {
+            position: absolute;
+            left: 0;
+            top: 0;
+            width: 40px;
+            height: 40px;
+            background: var(--bg-dark);
+            border: 2px solid var(--primary);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: 700;
+            color: var(--primary);
+            z-index: 1;
+        }
+
+        .testimonial-card {
+            background: linear-gradient(145deg, rgba(255, 255, 255, 0.03) 0%, rgba(255, 255, 255, 0.01) 100%);
+            border: 1px solid rgba(255, 255, 255, 0.05);
+            padding: 30px;
+            border-radius: 20px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container nav-content">
+            <a href="index.html" class="logo">
+                Funngro<span style="color: var(--secondary);">.</span>
+            </a>
+            <div class="menu-toggle" onclick="toggleMenu()">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+            <div class="nav-links" id="navLinks">
+                <a href="index.html" class="nav-link">Teen</a>
+                <a href="company.html" class="nav-link active" style="color: var(--secondary);">Company</a>
+                <a href="#" class="nav-link">Shelancer</a>
+                <a href="#" class="btn btn-primary" style="background: var(--secondary);">Post a Project</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Company Hero -->
+    <section class="hero">
+        <div class="section-bg"
+            style="background: radial-gradient(circle, rgba(16, 185, 129, 0.15) 0%, rgba(0, 0, 0, 0) 70%);"></div>
+        <div class="container grid-2">
+            <div data-aos="fade-right">
+                <div class="badge"
+                    style="background: rgba(59, 130, 246, 0.1); color: var(--primary); display: inline-block; padding: 6px 16px; border-radius: 20px; font-size: 0.9rem; margin-bottom: 20px; border: 1px solid rgba(59, 130, 246, 0.2);">
+                    🏢 For Modern Businesses
+                </div>
+                <h1>Scale Your Business with <span class="text-gradient"
+                        style="background: linear-gradient(135deg, #10b981 0%, #3b82f6 100%); background-clip: text; -webkit-background-clip: text; -webkit-text-fill-color: transparent;">Gen
+                        Z Potential</span></h1>
+                <p>Access a pool of 50,00,000+ smart teenlancers ready to work on your projects. From social media to
+                    testing, get work done efficiently.</p>
+                <div style="display: flex; gap: 15px;">
+                    <a href="#" class="btn btn-primary"
+                        style="background: var(--secondary); box-shadow: 0 4px 15px rgba(16, 185, 129, 0.3);">Hire
+                        Talent</a>
+                    <a href="#" class="btn btn-outline"
+                        style="border-color: var(--secondary); color: var(--secondary);">How it works?</a>
+                </div>
+            </div>
+            <div class="hero-image" data-aos="fade-left">
+                <div class="card animate-float" style="padding: 30px; border-color: var(--secondary);">
+                    <div style="text-align: center; margin-bottom: 20px;">
+                        <div style="font-size: 4rem; color: var(--secondary);">🚀</div>
+                        <h3>Project Delivery</h3>
+                        <p style="margin: 0;">On time, Every time</p>
+                    </div>
+                    <div
+                        style="background: rgba(255,255,255,0.05); border-radius: 12px; padding: 15px; margin-top: 20px;">
+                        <div style="display: flex; justify-content: space-between; margin-bottom: 8px;">
+                            <span>Social Media Campaign</span>
+                            <span style="color: var(--secondary);">Completed</span>
+                        </div>
+                        <div
+                            style="height: 6px; background: rgba(255,255,255,0.1); border-radius: 3px; overflow: hidden;">
+                            <div style="width: 100%; height: 100%; background: var(--secondary);"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Benefits Section -->
+    <section>
+        <div class="container">
+            <div style="text-align: center; margin-bottom: 60px;">
+                <h2>Why Hire <span style="color: var(--secondary);">Teenlancers?</span></h2>
+                <p>It's not just about cost; it's about perspective, energy, and tech-savviness.</p>
+            </div>
+
+            <div class="grid-3">
+                <div class="card" data-aos="fade-up">
+                    <h3 style="color: var(--secondary);">💡 Fresh Perspective</h3>
+                    <p>Gen Z brings new ideas and modern solutions to traditional business problems. They know what's
+                        trending.</p>
+                </div>
+                <div class="card" data-aos="fade-up" data-aos-delay="100">
+                    <h3 style="color: var(--secondary);">⚡ Cost Effective</h3>
+                    <p>Get high-quality work done at a fraction of the cost of traditional hiring. Pay per project.</p>
+                </div>
+                <div class="card" data-aos="fade-up" data-aos-delay="200">
+                    <h3 style="color: var(--secondary);">🌐 Digital Natives</h3>
+                    <p>Born with technology, they are faster at adapting to new digital tools and social platforms.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- How It Works -->
+    <section style="background: rgba(255,255,255,0.02);">
+        <div class="container grid-2">
+            <div data-aos="fade-right">
+                <h2>Simple <span class="text-gradient">Hiring Process</span></h2>
+                <p>We've made it incredibly easy to post a project and get started.</p>
+
+                <div style="margin-top: 40px;">
+                    <div class="process-step">
+                        <div class="step-number">1</div>
+                        <h4>Register Company</h4>
+                        <p>Create your company profile in under 2 minutes.</p>
+                    </div>
+                    <div class="process-step">
+                        <div class="step-number">2</div>
+                        <h4>Post Project</h4>
+                        <p>Describe your requirement, budget, and timeline.</p>
+                    </div>
+                    <div class="process-step">
+                        <div class="step-number">3</div>
+                        <h4>Select Talent</h4>
+                        <p>Review applications and select the best teenlancer.</p>
+                    </div>
+                    <div class="process-step">
+                        <div class="step-number">4</div>
+                        <h4>Get Work Done</h4>
+                        <p>Receive deliverables and pay securely.</p>
+                    </div>
+                </div>
+            </div>
+            <div data-aos="fade-left" style="display: flex; align-items: center; justify-content: center;">
+                <!-- Visual representation of the dashboard -->
+                <div class="card" style="width: 100%; max-width: 450px;">
+                    <div
+                        style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 25px;">
+                        <h4>Recent Applicants</h4>
+                        <span
+                            style="background: var(--secondary); color: black; font-weight: bold; font-size: 0.8rem; padding: 2px 8px; border-radius: 10px;">New</span>
+                    </div>
+                    <div style="display: flex; gap: 15px; margin-bottom: 20px; align-items: center;">
+                        <div style="width: 40px; height: 40px; background: #ddd; border-radius: 50%;"></div>
+                        <div>
+                            <h5>Aarav Patel</h5>
+                            <small class="text-muted">Graphic Designer • 4.9 ⭐</small>
+                        </div>
+                    </div>
+                    <div style="display: flex; gap: 15px; margin-bottom: 20px; align-items: center;">
+                        <div style="width: 40px; height: 40px; background: #ddd; border-radius: 50%;"></div>
+                        <div>
+                            <h5>Sneha Gupta</h5>
+                            <small class="text-muted">Content Writer • 4.8 ⭐</small>
+                        </div>
+                    </div>
+                    <div style="display: flex; gap: 15px; margin-bottom: 0px; align-items: center;">
+                        <div style="width: 40px; height: 40px; background: #ddd; border-radius: 50%;"></div>
+                        <div>
+                            <h5>Rohan Singh</h5>
+                            <small class="text-muted">Video Editor • 5.0 ⭐</small>
+                        </div>
+                    </div>
+                    <button class="btn btn-primary"
+                        style="width: 100%; margin-top: 25px; background: var(--secondary);">View All</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="grid-4">
+                <div>
+                    <h3 class="logo" style="margin-bottom: 20px;">Funngro<span style="color: var(--secondary);">.</span>
+                    </h3>
+                    <p>Empowering businesses with the energy of the next generation.</p>
+                </div>
+                <div>
+                    <h4>Platform</h4>
+                    <ul style="list-style: none; margin-top: 15px;">
+                        <li style="margin-bottom: 10px;"><a href="#" class="text-muted">Browse Talent</a></li>
+                        <li style="margin-bottom: 10px;"><a href="#" class="text-muted">Success Stories</a></li>
+                        <li style="margin-bottom: 10px;"><a href="#" class="text-muted">Pricing</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4>Support</h4>
+                    <ul style="list-style: none; margin-top: 15px;">
+                        <li style="margin-bottom: 10px;"><a href="#" class="text-muted">Help Center</a></li>
+                        <li style="margin-bottom: 10px;"><a href="#" class="text-muted">Contact Us</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4>Social</h4>
+                    <div style="display: flex; gap: 15px; margin-top: 15px;">
+                        <a href="#" class="text-muted">LinkedIn</a>
+                        <a href="#" class="text-muted">Twitter</a>
+                    </div>
+                </div>
+            </div>
+            <div
+                style="text-align: center; margin-top: 60px; padding-top: 20px; border-top: 1px solid rgba(255,255,255,0.05); color: var(--text-muted);">
+                &copy; 2024 Funngro. All rights reserved.
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        AOS.init({
+            duration: 800,
+            once: true,
+            offset: 100
+        });
+
+        function toggleMenu() {
+            const nav = document.getElementById('navLinks');
+            nav.classList.toggle('active');
+        }
+    </script>
+</body>
+
+</html>
